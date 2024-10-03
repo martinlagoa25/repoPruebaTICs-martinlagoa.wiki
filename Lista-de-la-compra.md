@@ -1,5 +1,5 @@
-Tabaco
-Pañales
-Cerveza
-Pañuelos 
-Pechugas
+* Tabaco
+* Pañales
+* Cerveza
+* Pañuelos 
+* Pechugas
